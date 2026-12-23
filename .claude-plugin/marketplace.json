@@ -1,0 +1,5 @@
+{
+  "name": "christmas-magic",
+  "owner": { "name": "Otterdays" },
+  "plugins": [{ "name": "christmas-magic", "source": "./" }]
+}
